@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-28T15:42:13+00:00",
+ "generated_at": "2026-11-28T23:54:08+00:00",
  "method": "Counted from the files served under web/data; reference list of 28 states + 8 union territories is typed in.",
  "summary": {
   "states_and_uts_expected": 36,
@@ -11,11 +11,11 @@
   "river_reaches_total": 261790,
   "river_reaches_exported": 9469,
   "districts_with_river": 724,
-  "alerts_in_file": 7,
-  "alerts_unexpired": 7,
-  "alerts_unmatched": 4,
-  "stations": 128,
-  "observations": 128,
+  "alerts_in_file": 5,
+  "alerts_unexpired": 5,
+  "alerts_unmatched": 3,
+  "stations": 130,
+  "observations": 130,
   "exposure_layers_populated": 8,
   "exposure_layers_unavailable": [
    "land_cover",
@@ -89,7 +89,7 @@
    "glacial_lakes": 0,
    "river_reaches": 26,
    "stations": 0,
-   "active_alerts": 1
+   "active_alerts": 0
   },
   {
    "name": "Gujarat",
@@ -288,7 +288,7 @@
    "districts": 75,
    "glacial_lakes": 0,
    "river_reaches": 598,
-   "stations": 1,
+   "stations": 2,
    "active_alerts": 0
   },
   {
@@ -298,7 +298,7 @@
    "districts": 13,
    "glacial_lakes": 15,
    "river_reaches": 427,
-   "stations": 1,
+   "stations": 2,
    "active_alerts": 0
   },
   {
@@ -442,22 +442,22 @@
    "label": "NDMA SACHET official alerts (CAP)",
    "category": "AVAILABLE_VERIFIED",
    "update": "live",
-   "records": 7,
+   "records": 5,
    "source_status": "OK",
-   "data_date": "2026-11-28T20:23:38+05:30",
+   "data_date": "2026-11-29T03:54:28+05:30",
    "source_url": "https://sachet.ndma.gov.in/cap_public_website/rss/rss_india.xml",
-   "note": "7 unexpired at build time; district matching by area name (lower confidence) or polygon."
+   "note": "5 unexpired at build time; district matching by area name (lower confidence) or polygon."
   },
   {
    "id": "nwdp_telemetry",
    "label": "CWC / NWDP station readings",
    "category": "AVAILABLE_INCOMPLETE",
    "update": "periodic",
-   "records": 128,
+   "records": 130,
    "source_status": "OK",
    "data_date": "2026-11-27T23:00:00+00:00",
    "source_url": "https://nwdp.nwic.gov.in/api/3/action/package_search",
-   "note": "128 stations; only datasets with a recognisable schema are read, within a time budget. Readings are shown as source-reported and are not quality-checked."
+   "note": "130 stations; only datasets with a recognisable schema are read, within a time budget. Readings are shown as source-reported and are not quality-checked."
   },
   {
    "id": "imd_api",
@@ -530,25 +530,25 @@
   {
    "id": "sachet",
    "status": "OK",
-   "records": 7,
-   "data_date": "2026-11-28T20:23:38+05:30",
-   "fetched_at": "2026-11-28T15:26:30+00:00",
-   "detail": "7 current alert(s) from 1 feed(s)"
+   "records": 5,
+   "data_date": "2026-11-29T03:54:28+05:30",
+   "fetched_at": "2026-11-28T23:38:18+00:00",
+   "detail": "5 current alert(s) from 12 feed(s)"
   },
   {
    "id": "nwdp_cwc",
    "status": "OK",
-   "records": 128,
+   "records": 130,
    "data_date": "2026-11-27T23:00:00+00:00",
-   "fetched_at": "2026-11-28T15:26:58+00:00",
-   "detail": "128 station observation(s) from 68 recently updated dataset(s)"
+   "fetched_at": "2026-11-28T23:38:53+00:00",
+   "detail": "130 station observation(s) from 68 recently updated dataset(s)"
   },
   {
    "id": "imd",
    "status": "NEEDS_API_KEY",
    "records": 0,
    "data_date": null,
-   "fetched_at": "2026-11-28T15:42:13+00:00",
+   "fetched_at": "2026-11-28T23:54:07+00:00",
    "detail": "IMD_API_KEY is not set. Register at https://api.imd.gov.in/public/register.php, then set the key as an environment variable / secret. IMD also describes an IP-whitelisting step."
   },
   {
@@ -556,7 +556,7 @@
    "status": "DISABLED",
    "records": 0,
    "data_date": null,
-   "fetched_at": "2026-11-28T15:42:13+00:00",
+   "fetched_at": "2026-11-28T23:54:07+00:00",
    "detail": "IMD's own map site uses this public service, but it is not a documented API and terms are unclear. Disabled by default; enable only after IMD's nodal officer confirms programmatic use is allowed."
   }
  ],
