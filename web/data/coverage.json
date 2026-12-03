@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-02T15:21:54+00:00",
+ "generated_at": "2026-12-03T17:31:13+00:00",
  "method": "Counted from the files served under web/data; reference list of 28 states + 8 union territories is typed in.",
  "summary": {
   "states_and_uts_expected": 36,
@@ -12,20 +12,20 @@
   "river_reaches_exported": 9469,
   "districts_with_river": 724,
   "alerts_in_file": 7,
-  "alerts_unexpired": 7,
+  "alerts_unexpired": 0,
   "alerts_unmatched": 3,
-  "stations": 295,
-  "observations": 314,
+  "stations": 296,
+  "observations": 319,
   "exposure_layers_populated": 8,
   "exposure_layers_unavailable": [
    "land_cover",
    "ecosystems"
   ],
   "live_feeds_ok": [
-   "sachet",
    "nwdp_cwc"
   ],
   "live_feeds_not_working": [
+   "sachet",
    "imd",
    "imd_geoserver"
   ]
@@ -58,7 +58,7 @@
    "districts": 33,
    "glacial_lakes": 0,
    "river_reaches": 371,
-   "stations": 7,
+   "stations": 6,
    "active_alerts": 0
   },
   {
@@ -98,7 +98,7 @@
    "districts": 33,
    "glacial_lakes": 0,
    "river_reaches": 271,
-   "stations": 31,
+   "stations": 34,
    "active_alerts": 0
   },
   {
@@ -138,7 +138,7 @@
    "districts": 30,
    "glacial_lakes": 0,
    "river_reaches": 391,
-   "stations": 10,
+   "stations": 9,
    "active_alerts": 0
   },
   {
@@ -148,8 +148,8 @@
    "districts": 14,
    "glacial_lakes": 0,
    "river_reaches": 328,
-   "stations": 4,
-   "active_alerts": 1
+   "stations": 3,
+   "active_alerts": 0
   },
   {
    "name": "Madhya Pradesh",
@@ -198,7 +198,7 @@
    "districts": 8,
    "glacial_lakes": 0,
    "river_reaches": 39,
-   "stations": 9,
+   "stations": 8,
    "active_alerts": 0
   },
   {
@@ -218,7 +218,7 @@
    "districts": 30,
    "glacial_lakes": 0,
    "river_reaches": 254,
-   "stations": 41,
+   "stations": 43,
    "active_alerts": 0
   },
   {
@@ -258,8 +258,8 @@
    "districts": 37,
    "glacial_lakes": 0,
    "river_reaches": 243,
-   "stations": 14,
-   "active_alerts": 1
+   "stations": 17,
+   "active_alerts": 0
   },
   {
    "name": "Telangana",
@@ -359,7 +359,7 @@
    "glacial_lakes": 56,
    "river_reaches": 700,
    "stations": 0,
-   "active_alerts": 1
+   "active_alerts": 0
   },
   {
    "name": "Ladakh",
@@ -369,7 +369,7 @@
    "glacial_lakes": 177,
    "river_reaches": 848,
    "stations": 0,
-   "active_alerts": 1
+   "active_alerts": 0
   },
   {
    "name": "Lakshadweep",
@@ -440,24 +440,24 @@
   {
    "id": "sachet",
    "label": "NDMA SACHET official alerts (CAP)",
-   "category": "AVAILABLE_VERIFIED",
+   "category": "BLOCKED",
    "update": "live",
    "records": 7,
-   "source_status": "OK",
-   "data_date": "2026-12-02T20:30:54+05:30",
-   "source_url": "https://sachet.ndma.gov.in/cap_public_website/rss/rss_india.xml",
-   "note": "7 unexpired at build time; district matching by area name (lower confidence) or polygon."
+   "source_status": "BLOCKED",
+   "data_date": null,
+   "source_url": "https://sachet.ndma.gov.in",
+   "note": "0 unexpired at build time; district matching by area name (lower confidence) or polygon."
   },
   {
    "id": "nwdp_telemetry",
    "label": "CWC / NWDP station readings",
    "category": "AVAILABLE_INCOMPLETE",
    "update": "periodic",
-   "records": 314,
+   "records": 319,
    "source_status": "OK",
-   "data_date": "2026-12-03T09:00:00+00:00",
+   "data_date": "2026-12-04T16:30:00+00:00",
    "source_url": "https://nwdp.nwic.gov.in/api/3/action/package_search",
-   "note": "295 stations; only datasets with a recognisable schema are read, within a time budget. Readings are shown as source-reported and are not quality-checked."
+   "note": "296 stations; only datasets with a recognisable schema are read, within a time budget. Readings are shown as source-reported and are not quality-checked."
   },
   {
    "id": "imd_api",
@@ -529,26 +529,26 @@
  "feeds": [
   {
    "id": "sachet",
-   "status": "OK",
-   "records": 7,
-   "data_date": "2026-12-02T20:30:54+05:30",
-   "fetched_at": "2026-12-02T15:05:04+00:00",
-   "detail": "7 current alert(s) from 12 feed(s)"
+   "status": "BLOCKED",
+   "records": 0,
+   "data_date": null,
+   "fetched_at": "2026-12-03T17:15:25+00:00",
+   "detail": "No SACHET feed could be read. Add working feed URLs from your endpoint test to config/live_sources.json (sachet.feeds). The last successfully read alerts are kept unchanged and keep their own refresh time."
   },
   {
    "id": "nwdp_cwc",
    "status": "OK",
-   "records": 314,
-   "data_date": "2026-12-03T09:00:00+00:00",
-   "fetched_at": "2026-12-02T15:06:41+00:00",
-   "detail": "314 station observation(s) from 68 recently updated dataset(s)"
+   "records": 319,
+   "data_date": "2026-12-04T16:30:00+00:00",
+   "fetched_at": "2026-12-03T17:15:51+00:00",
+   "detail": "319 station observation(s) from 68 recently updated dataset(s)"
   },
   {
    "id": "imd",
    "status": "NEEDS_API_KEY",
    "records": 0,
    "data_date": null,
-   "fetched_at": "2026-12-02T15:21:53+00:00",
+   "fetched_at": "2026-12-03T17:31:13+00:00",
    "detail": "IMD_API_KEY is not set. Register at https://api.imd.gov.in/public/register.php, then set the key as an environment variable / secret. IMD also describes an IP-whitelisting step."
   },
   {
@@ -556,7 +556,7 @@
    "status": "DISABLED",
    "records": 0,
    "data_date": null,
-   "fetched_at": "2026-12-02T15:21:53+00:00",
+   "fetched_at": "2026-12-03T17:31:13+00:00",
    "detail": "IMD's own map site uses this public service, but it is not a documented API and terms are unclear. Disabled by default; enable only after IMD's nodal officer confirms programmatic use is allowed."
   }
  ],
