@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T02:17:59+00:00",
+  "generated_at": "2026-12-06T11:46:04+00:00",
   "sources": {
     "sachet": {
       "id": "sachet",
@@ -9,7 +9,7 @@
       "status": "BLOCKED",
       "detail": "No SACHET feed could be read. Add working feed URLs from your endpoint test to config/live_sources.json (sachet.feeds). The last successfully read alerts are kept unchanged and keep their own refresh time.",
       "records": 0,
-      "fetched_at": "2026-12-06T02:17:59+00:00",
+      "fetched_at": "2026-12-06T11:46:04+00:00",
       "data_date": null,
       "blockers": [],
       "feeds_ok": [],
@@ -76,12 +76,12 @@
       "kind": "OBSERVED",
       "evidence": "OFFICIAL",
       "status": "OK",
-      "detail": "222 station observation(s) from 68 recently updated dataset(s)",
-      "records": 222,
-      "fetched_at": "2026-12-06T02:18:26+00:00",
+      "detail": "185 station observation(s) from 68 recently updated dataset(s)",
+      "records": 185,
+      "fetched_at": "2026-12-06T11:46:30+00:00",
       "data_date": "2026-12-05T23:30:00+00:00",
       "blockers": [
-        "NWDP time budget reached: 273 dataset resource(s) not re-read this run; 38 earlier reading(s) kept with their original observation times"
+        "NWDP time budget reached: 259 dataset resource(s) not re-read this run; 12 earlier reading(s) kept with their original observation times"
       ]
     },
     "imd": {
@@ -92,7 +92,7 @@
       "status": "NEEDS_API_KEY",
       "detail": "IMD_API_KEY is not set. Register at https://api.imd.gov.in/public/register.php, then set the key as an environment variable / secret. IMD also describes an IP-whitelisting step.",
       "records": 0,
-      "fetched_at": "2026-12-06T02:33:40+00:00",
+      "fetched_at": "2026-12-06T12:01:44+00:00",
       "data_date": null,
       "blockers": [
         "IMD API key required (and possibly IP whitelisting by IMD)"
@@ -106,7 +106,7 @@
       "status": "DISABLED",
       "detail": "IMD's own map site uses this public service, but it is not a documented API and terms are unclear. Disabled by default; enable only after IMD's nodal officer confirms programmatic use is allowed.",
       "records": 0,
-      "fetched_at": "2026-12-06T02:33:40+00:00",
+      "fetched_at": "2026-12-06T12:01:44+00:00",
       "data_date": null,
       "blockers": []
     }
