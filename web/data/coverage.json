@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-05T20:39:30+00:00",
+ "generated_at": "2026-12-06T02:33:40+00:00",
  "method": "Counted from the files served under web/data; reference list of 28 states + 8 union territories is typed in.",
  "summary": {
   "states_and_uts_expected": 36,
@@ -14,8 +14,8 @@
   "alerts_in_file": 7,
   "alerts_unexpired": 0,
   "alerts_unmatched": 3,
-  "stations": 233,
-  "observations": 243,
+  "stations": 212,
+  "observations": 222,
   "exposure_layers_populated": 8,
   "exposure_layers_unavailable": [
    "land_cover",
@@ -78,7 +78,7 @@
    "districts": 28,
    "glacial_lakes": 0,
    "river_reaches": 233,
-   "stations": 3,
+   "stations": 2,
    "active_alerts": 0
   },
   {
@@ -148,7 +148,7 @@
    "districts": 14,
    "glacial_lakes": 0,
    "river_reaches": 328,
-   "stations": 1,
+   "stations": 0,
    "active_alerts": 0
   },
   {
@@ -258,7 +258,7 @@
    "districts": 37,
    "glacial_lakes": 0,
    "river_reaches": 243,
-   "stations": 18,
+   "stations": 0,
    "active_alerts": 0
   },
   {
@@ -278,7 +278,7 @@
    "districts": 8,
    "glacial_lakes": 0,
    "river_reaches": 31,
-   "stations": 1,
+   "stations": 0,
    "active_alerts": 0
   },
   {
@@ -453,11 +453,11 @@
    "label": "CWC / NWDP station readings",
    "category": "AVAILABLE_INCOMPLETE",
    "update": "periodic",
-   "records": 243,
+   "records": 222,
    "source_status": "OK",
    "data_date": "2026-12-05T23:30:00+00:00",
    "source_url": "https://nwdp.nwic.gov.in/api/3/action/package_search",
-   "note": "233 stations; only datasets with a recognisable schema are read, within a time budget. Readings are shown as source-reported and are not quality-checked."
+   "note": "212 stations; only datasets with a recognisable schema are read, within a time budget. Readings are shown as source-reported and are not quality-checked."
   },
   {
    "id": "imd_api",
@@ -532,23 +532,23 @@
    "status": "BLOCKED",
    "records": 0,
    "data_date": null,
-   "fetched_at": "2026-12-05T20:23:47+00:00",
+   "fetched_at": "2026-12-06T02:17:59+00:00",
    "detail": "No SACHET feed could be read. Add working feed URLs from your endpoint test to config/live_sources.json (sachet.feeds). The last successfully read alerts are kept unchanged and keep their own refresh time."
   },
   {
    "id": "nwdp_cwc",
    "status": "OK",
-   "records": 243,
+   "records": 222,
    "data_date": "2026-12-05T23:30:00+00:00",
-   "fetched_at": "2026-12-05T20:24:13+00:00",
-   "detail": "243 station observation(s) from 68 recently updated dataset(s)"
+   "fetched_at": "2026-12-06T02:18:26+00:00",
+   "detail": "222 station observation(s) from 68 recently updated dataset(s)"
   },
   {
    "id": "imd",
    "status": "NEEDS_API_KEY",
    "records": 0,
    "data_date": null,
-   "fetched_at": "2026-12-05T20:39:30+00:00",
+   "fetched_at": "2026-12-06T02:33:40+00:00",
    "detail": "IMD_API_KEY is not set. Register at https://api.imd.gov.in/public/register.php, then set the key as an environment variable / secret. IMD also describes an IP-whitelisting step."
   },
   {
@@ -556,7 +556,7 @@
    "status": "DISABLED",
    "records": 0,
    "data_date": null,
-   "fetched_at": "2026-12-05T20:39:30+00:00",
+   "fetched_at": "2026-12-06T02:33:40+00:00",
    "detail": "IMD's own map site uses this public service, but it is not a documented API and terms are unclear. Disabled by default; enable only after IMD's nodal officer confirms programmatic use is allowed."
   }
  ],
