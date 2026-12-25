@@ -9,6 +9,7 @@ web/data/live/status.json, plus a provenance record.
 import json
 import math
 import os
+import html
 import re
 import time
 import xml.etree.ElementTree as ET
@@ -46,7 +47,15 @@ def parse_dt(s):
 
 # --------------------------------------------------------------------------- SACHET
 def parse_rss(content):
-    root = ET.fromstring(content)
+    try:
+        root = ET.fromstring(content)
+    except ET.ParseError:
+        # SACHET can serve the feed as an HTML page: read its official CAP file links.
+        page = content.decode("utf-8", "replace")
+        links = re.findall(r'<a\s+href="(https?://[^"]*FetchXMLFile\?identifier=\d+)"\s*>(.*?)</a>', page, flags=re.I | re.S)
+        if not links:
+            raise
+        return [{"link": html.unescape(u), "title": html.unescape(t).strip()} for u, t in links]
     items = []
     for el in root.iter():
         if strip_ns(el.tag) in ("item", "entry"):
