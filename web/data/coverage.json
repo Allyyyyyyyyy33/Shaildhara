@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T13:21:17+00:00",
+ "generated_at": "2026-12-27T19:57:24+00:00",
  "method": "Counted from the files served under web/data; reference list of 28 states + 8 union territories is typed in.",
  "summary": {
   "states_and_uts_expected": 36,
@@ -11,11 +11,11 @@
   "river_reaches_total": 261790,
   "river_reaches_exported": 9469,
   "districts_with_river": 724,
-  "alerts_in_file": 33,
-  "alerts_unexpired": 33,
+  "alerts_in_file": 32,
+  "alerts_unexpired": 32,
   "alerts_unmatched": 3,
-  "stations": 82,
-  "observations": 83,
+  "stations": 97,
+  "observations": 98,
   "exposure_layers_populated": 8,
   "exposure_layers_unavailable": [
    "land_cover",
@@ -78,7 +78,7 @@
    "districts": 28,
    "glacial_lakes": 0,
    "river_reaches": 233,
-   "stations": 3,
+   "stations": 11,
    "active_alerts": 0
   },
   {
@@ -109,7 +109,7 @@
    "glacial_lakes": 0,
    "river_reaches": 78,
    "stations": 0,
-   "active_alerts": 4
+   "active_alerts": 3
   },
   {
    "name": "Himachal Pradesh",
@@ -168,7 +168,7 @@
    "districts": 36,
    "glacial_lakes": 0,
    "river_reaches": 763,
-   "stations": 1,
+   "stations": 2,
    "active_alerts": 0
   },
   {
@@ -229,7 +229,7 @@
    "glacial_lakes": 0,
    "river_reaches": 116,
    "stations": 37,
-   "active_alerts": 6
+   "active_alerts": 5
   },
   {
    "name": "Rajasthan",
@@ -239,7 +239,7 @@
    "glacial_lakes": 0,
    "river_reaches": 262,
    "stations": 1,
-   "active_alerts": 0
+   "active_alerts": 1
   },
   {
    "name": "Sikkim",
@@ -268,7 +268,7 @@
    "districts": 33,
    "glacial_lakes": 0,
    "river_reaches": 260,
-   "stations": 1,
+   "stations": 7,
    "active_alerts": 0
   },
   {
@@ -289,7 +289,7 @@
    "glacial_lakes": 0,
    "river_reaches": 598,
    "stations": 6,
-   "active_alerts": 3
+   "active_alerts": 4
   },
   {
    "name": "Uttarakhand",
@@ -299,7 +299,7 @@
    "glacial_lakes": 15,
    "river_reaches": 427,
    "stations": 1,
-   "active_alerts": 5
+   "active_alerts": 4
   },
   {
    "name": "West Bengal",
@@ -442,22 +442,22 @@
    "label": "NDMA SACHET official alerts (CAP)",
    "category": "AVAILABLE_VERIFIED",
    "update": "live",
-   "records": 33,
+   "records": 32,
    "source_status": "OK",
-   "data_date": "2026-12-27T17:40:01+05:30",
+   "data_date": "2026-12-28T01:03:41+05:30",
    "source_url": "https://sachet.ndma.gov.in/cap_public_website/rss/rss_india.xml",
-   "note": "33 unexpired at build time; district matching by area name (lower confidence) or polygon."
+   "note": "32 unexpired at build time; district matching by area name (lower confidence) or polygon."
   },
   {
    "id": "nwdp_telemetry",
    "label": "CWC / NWDP station readings",
    "category": "AVAILABLE_INCOMPLETE",
    "update": "periodic",
-   "records": 83,
+   "records": 98,
    "source_status": "OK",
    "data_date": "2026-12-26T23:00:00+00:00",
    "source_url": "https://nwdp.nwic.gov.in/api/3/action/package_search",
-   "note": "82 stations; only datasets with a recognisable schema are read, within a time budget. Readings are shown as source-reported and are not quality-checked."
+   "note": "97 stations; only datasets with a recognisable schema are read, within a time budget. Readings are shown as source-reported and are not quality-checked."
   },
   {
    "id": "imd_api",
@@ -530,25 +530,25 @@
   {
    "id": "sachet",
    "status": "OK",
-   "records": 33,
-   "data_date": "2026-12-27T17:40:01+05:30",
-   "fetched_at": "2026-12-27T13:04:33+00:00",
-   "detail": "33 current alert(s) from 12 feed(s)"
+   "records": 32,
+   "data_date": "2026-12-28T01:03:41+05:30",
+   "fetched_at": "2026-12-27T19:41:17+00:00",
+   "detail": "32 current alert(s) from 12 feed(s)"
   },
   {
    "id": "nwdp_cwc",
    "status": "OK",
-   "records": 83,
+   "records": 98,
    "data_date": "2026-12-26T23:00:00+00:00",
-   "fetched_at": "2026-12-27T13:06:03+00:00",
-   "detail": "83 station observation(s) from 67 recently updated dataset(s)"
+   "fetched_at": "2026-12-27T19:42:08+00:00",
+   "detail": "98 station observation(s) from 67 recently updated dataset(s)"
   },
   {
    "id": "imd",
    "status": "NEEDS_API_KEY",
    "records": 0,
    "data_date": null,
-   "fetched_at": "2026-12-27T13:21:17+00:00",
+   "fetched_at": "2026-12-27T19:57:24+00:00",
    "detail": "IMD_API_KEY is not set. Register at https://api.imd.gov.in/public/register.php, then set the key as an environment variable / secret. IMD also describes an IP-whitelisting step."
   },
   {
@@ -556,7 +556,7 @@
    "status": "DISABLED",
    "records": 0,
    "data_date": null,
-   "fetched_at": "2026-12-27T13:21:17+00:00",
+   "fetched_at": "2026-12-27T19:57:24+00:00",
    "detail": "IMD's own map site uses this public service, but it is not a documented API and terms are unclear. Disabled by default; enable only after IMD's nodal officer confirms programmatic use is allowed."
   }
  ],
