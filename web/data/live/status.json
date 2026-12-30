@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T23:30:02+00:00",
+  "generated_at": "2026-12-30T06:09:46+00:00",
   "sources": {
     "sachet": {
       "id": "sachet",
@@ -7,10 +7,10 @@
       "kind": "WARNING",
       "evidence": "OFFICIAL",
       "status": "OK",
-      "detail": "14 current alert(s) from 12 feed(s)",
-      "records": 14,
-      "fetched_at": "2026-12-29T23:30:02+00:00",
-      "data_date": "2026-12-30T04:21:00+05:30",
+      "detail": "9 current alert(s) from 12 feed(s)",
+      "records": 9,
+      "fetched_at": "2026-12-30T06:09:47+00:00",
+      "data_date": "2026-12-30T10:19:45+05:30",
       "blockers": [],
       "feeds_ok": [
         "https://sachet.ndma.gov.in/cap_public_website/rss/rss_india.xml",
@@ -34,12 +34,12 @@
       "kind": "OBSERVED",
       "evidence": "OFFICIAL",
       "status": "OK",
-      "detail": "187 station observation(s) from 67 recently updated dataset(s)",
-      "records": 187,
-      "fetched_at": "2026-12-29T23:30:37+00:00",
-      "data_date": "2026-12-28T23:00:00+00:00",
+      "detail": "236 station observation(s) from 67 recently updated dataset(s)",
+      "records": 236,
+      "fetched_at": "2026-12-30T06:10:21+00:00",
+      "data_date": "2026-12-29T23:00:00+00:00",
       "blockers": [
-        "NWDP time budget reached: 182 dataset resource(s) not re-read this run; 5 earlier reading(s) kept with their original observation times"
+        "NWDP time budget reached: 179 dataset resource(s) not re-read this run; 5 earlier reading(s) kept with their original observation times"
       ]
     },
     "imd": {
@@ -50,7 +50,7 @@
       "status": "NEEDS_API_KEY",
       "detail": "IMD_API_KEY is not set. Register at https://api.imd.gov.in/public/register.php, then set the key as an environment variable / secret. IMD also describes an IP-whitelisting step.",
       "records": 0,
-      "fetched_at": "2026-12-29T23:45:52+00:00",
+      "fetched_at": "2026-12-30T06:25:35+00:00",
       "data_date": null,
       "blockers": [
         "IMD API key required (and possibly IP whitelisting by IMD)"
@@ -64,7 +64,7 @@
       "status": "DISABLED",
       "detail": "IMD's own map site uses this public service, but it is not a documented API and terms are unclear. Disabled by default; enable only after IMD's nodal officer confirms programmatic use is allowed.",
       "records": 0,
-      "fetched_at": "2026-12-29T23:45:52+00:00",
+      "fetched_at": "2026-12-30T06:25:35+00:00",
       "data_date": null,
       "blockers": []
     }
